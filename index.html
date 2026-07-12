@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="stylesheet" href="amorgosnavbar.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Collection | Private Suites</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+
+
+     
+<body>
+
+       <body>
+
+    <nav class="nav-minimal centered">
+        <div class="logo">THE COLLECTION</div>
+        <ul class="nav-links">
+            <li><a href="index.html">The Suites</a></li>
+            <li class="dropdown">
+                <a href="#" class="dropbtn active">Explore Amorgos</a>
+                <div class="dropdown-content">
+                    <a href="activities.html">Activities & Diving</a>
+                    <a href="monastery.html">Hozoviotissa Monastery</a>
+                    <a href="hiking.html">Hiking Trails</a>
+                    <a href="museum.html">Archaeological Museum</a>
+                    <a href="gastronomy.html">Local Flavors</a>
+                </div>
+            </li>
+            <li><a href="contact.html">Request a Stay</a></li>
+        </ul>
+    </nav>
+
+  
+ <main class="gallery-container">
+     <section class="video-hero">
+         <video muted playsinline class="hero-video" id="heroVideoPlayer">
+             <source src="assets/video/hero-loop-cinematic-1.mp4" type="video/mp4">
+         </video>
+         <div class="hero-overlay"></div>
+         <header class="gallery-header">
+             <h1>Curated Living</h1>
+             <p>A private portfolio of architectural retreats.</p>
+         </header>
+     </section>
+
+        <section class="suite-grid">
+            <article class="suite-card wide" data-suite="IRIS Studio">
+                <a href="property-iris.html" class="suite-link">
+                    <div class="img-reveal">
+                        <img src="assets/images/suites/suite-1.webp" alt="IRIS Studio">
+                    </div>
+                    <div class="info">
+                        <h2>IRIS</h2>
+                        <p class="suite-location">Studio in Aigiale</p>
+                        <div class="suite-specs">3 guests • 1 bed • 1 bath</div>
+                        <button class="open-modal">Enquire</button>
+                    </div>
+                </a>
+            </article>
+
+            <article class="suite-card feature" data-suite="CELINI House">
+                <a href="property-celini.html" class="suite-link">
+                    <div class="img-reveal">
+                        <img src="assets/images/suites/suite-2.webp" alt="CELINI House">
+                    </div>
+                    <div class="info">
+                        <h2>CELINI</h2>
+                        <p class="suite-location">Entire House at Aigiale Beach</p>
+                        <div class="suite-specs">6 guests • 3 beds • 2 baths</div>
+                        <button class="open-modal">Enquire</button>
+                    </div>
+                </a>
+            </article>
+
+            </section>
+
+        <section class="explore-hub">
+            <div class="hub-header">
+                <span class="subtitle">Deep Dive</span>
+                <h2>The Amorgos Experience</h2>
+            </div>
+
+            <div class="hub-grid">
+                <a href="monastery.html" class="hub-item tall">
+                    <img src="assets/images/explore/monastery-main.jpg" alt="Monastery">
+                    <div class="hub-overlay">
+                        <span class="hub-cat">Heritage</span>
+                        <h3>Hozoviotissa</h3>
+                        <span class="hub-link">Discover the cliffside marvel</span>
+                    </div>
+                </a>
+
+                <a href="activities.html" class="hub-item">
+                    <img src="assets/images/explore/diving.jpg" alt="Diving">
+                    <div class="hub-overlay">
+                        <span class="hub-cat">Adventure</span>
+                        <h3>The Big Blue</h3>
+                        <span class="hub-link">Explore the depths</span>
+                    </div>
+                </a>
+
+                <a href="gastronomy.html" class="hub-item">
+                    <img src="assets/images/explore/food.jpg" alt="Local Food">
+                    <div class="hub-overlay">
+                        <span class="hub-cat">Taste</span>
+                        <h3>Local Flavors</h3>
+                        <span class="hub-link">Psimeni Raki & More</span>
+                    </div>
+                </a>
+
+                <a href="hiking.html" class="hub-item wide">
+                    <img src="assets/images/explore/hiking-path.jpg" alt="Hiking">
+                    <div class="hub-overlay">
+                        <span class="hub-cat">Nature</span>
+                        <h3>The Blue Paths</h3>
+                        <span class="hub-link">Walk the ancient trails</span>
+                    </div>
+                </a>
+                
+                <a href="museum.html" class="hub-item">
+                    <img src="assets/images/explore/museum.jpg" alt="Museum">
+                    <div class="hub-overlay">
+                        <span class="hub-cat">Culture</span>
+                        <h3>Archaeological Museum</h3>
+                        <span class="hub-link">Cycladic History</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="gallery-reviews">
+            <div class="reviews-container">
+                <h2>Why Guests Choose The Collection</h2>
+                <div class="reviews-grid">
+                    </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="inquiryModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Request a Stay</h2>
+            <p id="modalSuiteName" class="suite-highlight"></p>
+            <form id="requestForm">
+                <button type="submit" class="submit-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+
+</html>

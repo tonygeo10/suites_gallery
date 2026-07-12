@@ -1,0 +1,33 @@
+/portfolio-suites-gallery
+│
+├── /assets
+│   ├── /images
+│   │   ├── /suites
+│   │   │   ├── suite-azure-hero.webp
+│   │   │   ├── suite-azure-gallery-1.webp
+│   │   │   └── ... (Repeat for all 5 rooms)
+│   │   ├── /branding
+│   │   │   ├── logo-dark.svg
+│   │   │   └── logo-light.svg
+│   │   └── favicon.ico
+│   │
+│   ├── /video
+│   │   └── hero-loop-cinematic.mp4
+│   │
+│   └── /docs
+│       └── suites-lookbook-2024.pdf
+│
+├── /css
+│   ├── main.css          /* Core layout and typography */
+│   ├── gallery-grid.css  /* The Bento/Magazine grid logic */
+│   └── animations.css    /* GSAP & CSS transition keyframes */
+│
+├── /js
+│   ├── main.js           /* Form handling and UI logic */
+│   ├── animations.js     /* GSAP ScrollTriggers and reveals */
+│   └── vendors/          /* (Optional) Local copies of GSAP if not using CDN */
+│
+├── index.html            /* The main "Gallery" landing page */
+├── thank-you.html        /* The "Concierge Hand-off" page */
+│
+└── .htaccess             /* For clean URLs (e.g., /thank-you instead of /thank-you.html) */

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IRIS Studio | Aigiale | The Collection</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/property.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="nav-minimal">
+        <a href="index.html" class="logo">THE COLLECTION</a>
+        <div class="nav-contact">Available by Request</div>
+    </nav>
+
+    <main class="property-container">
+        
+        <!-- Image Gallery -->
+        <section class="image-gallery">
+            <div class="gallery-main">
+                <img id="mainImage" src="assets/images/suites/suite-1-main.webp" alt="IRIS Studio main">
+            </div>
+            <div class="gallery-thumbnails">
+                <img src="assets/images/suites/suite-1-main.webp" alt="Image 1" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-1-bedroom.webp" alt="Image 2" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-1-kitchen.webp" alt="Image 3" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-1-bathroom.webp" alt="Image 4" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-1-outdoor.webp" alt="Image 5" class="thumbnail" onclick="changeImage(this)">
+            </div>
+        </section>
+
+        <!-- Property Details -->
+        <section class="property-details">
+            <div class="details-header">
+                <div>
+                    <h1>IRIS Studio</h1>
+                    <p class="location">Studio in Aigiale, Amorgos</p>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(12 reviews)</span>
+                    </div>
+                </div>
+                <button class="enquire-btn">Enquire Now</button>
+            </div>
+
+            <div class="highlights">
+                <div class="highlight">
+                    <span class="icon">👥</span>
+                    <div>
+                        <p class="label">Guests</p>
+                        <p class="value">3</p>
+                    </div>
+                </div>
+                <div class="highlight">
+                    <span class="icon">🛏️</span>
+                    <div>
+                        <p class="label">Beds</p>
+                        <p class="value">1</p>
+                    </div>
+                </div>
+                <div class="highlight">
+                    <span class="icon">🚿</span>
+                    <div>
+                        <p class="label">Bathrooms</p>
+                        <p class="value">1</p>
+                    </div>
+                </div>
+                <div class="highlight">
+                    <span class="icon">📍</span>
+                    <div>
+                        <p class="label">Location</p>
+                        <p class="value">Aigiale</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-section">
+                <h2>About This Property</h2>
+                <p>A charming studio nestled in the heart of Aigiale. Perfect for a romantic escape or solo traveler seeking tranquility on the Cycladic island of Amorgos. Modern amenities meet traditional Cycladic architecture.</p>
+            </div>
+
+            <div class="amenities-section">
+                <h2>Amenities</h2>
+                <ul class="amenities-list">
+                    <li>WiFi & High-Speed Internet</li>
+                    <li>Air Conditioning</li>
+                    <li>Full Kitchen</li>
+                    <li>Private Terrace</li>
+                    <li>Sea Views</li>
+                    <li>Outdoor Shower</li>
+                    <li>Linens & Towels Provided</li>
+                </ul>
+            </div>
+
+            <div class="reviews-section">
+                <div class="reviews-header">
+                    <h2>Guest Reviews</h2>
+                    <div class="overall-rating">
+                        <span class="rating-stars">★★★★★</span>
+                        <span class="rating-value">4.9</span>
+                        <span class="rating-count">(12 reviews)</span>
+                    </div>
+                </div>
+                <div class="reviews-list">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">Sarah & Michael</p>
+                                <p class="review-date">September 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">Absolutely stunning property with incredible views. The location is perfect for exploring the island, and the owner was incredibly helpful. We couldn't have asked for a better stay!</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">Emma</p>
+                                <p class="review-date">August 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">A hidden gem! The studio is beautifully maintained and offers everything you need for a relaxing getaway. The outdoor terrace is perfect for watching sunsets. Highly recommended!</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">James</p>
+                                <p class="review-date">July 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★☆</span>
+                        </div>
+                        <p class="review-text">Great property in a peaceful location. The Cycladic architecture is charming and authentic. Only minor note: stairs can be narrow, but that's typical for old Greek buildings!</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">Lucia & Antonio</p>
+                                <p class="review-date">June 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">Our honeymoon was perfect here. The privacy, the views, the charm—everything exceeded expectations. The host went above and beyond to make our stay special. Thank you!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="enquire-section">
+                <button class="enquire-btn-large" onclick="openEnquireModal('IRIS Studio')">Request a Stay</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Enquire Modal -->
+    <div id="enquireModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeEnquireModal()">&times;</span>
+            <h2>Request a Stay</h2>
+            <p id="modalPropertyName" class="suite-highlight"></p>
+            <form id="requestForm" action="https://formspree.io/f/your-id" method="POST">
+                <input type="hidden" name="property_requested" id="propertyInput">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <input type="text" name="dates" placeholder="Preferred Dates (e.g., Late Sept 2026)" required>
+                <textarea name="message" placeholder="Notes on your stay (Special requirements, guest count...)"></textarea>
+                <button type="submit" class="submit-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        function changeImage(thumbnail) {
+            document.getElementById('mainImage').src = thumbnail.src;
+        }
+
+        function openEnquireModal(propertyName) {
+            const modal = document.getElementById('enquireModal');
+            document.getElementById('modalPropertyName').innerText = propertyName;
+            document.getElementById('propertyInput').value = propertyName;
+            modal.style.display = 'block';
+        }
+
+        function closeEnquireModal() {
+            document.getElementById('enquireModal').style.display = 'none';
+        }
+
+        window.onclick = (event) => {
+            const modal = document.getElementById('enquireModal');
+            if (event.target == modal) modal.style.display = 'none';
+        };
+
+        document.addEventListener('keydown', e => {
+            const modal = document.getElementById('enquireModal');
+            if (e.key === 'Escape' && modal.style.display === 'block') {
+                closeEnquireModal();
+            }
+        });
+
+        // Enquire buttons
+        document.querySelectorAll('.enquire-btn, .enquire-btn-large').forEach(btn => {
+            btn.addEventListener('click', () => openEnquireModal('IRIS Studio'));
+        });
+    </script>
+</body>
+</html>

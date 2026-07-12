@@ -1,0 +1,7 @@
+# Enable clean URLs
+RewriteEngine On
+
+# Redirect /thank-you to thank-you.html
+RewriteRule ^thank-you/?$ thank-you.html [L]
+
+# Other rules can be added as needed

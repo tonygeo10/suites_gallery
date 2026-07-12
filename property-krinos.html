@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KRINOS House | Lagkada | The Collection</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/property.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="nav-minimal">
+        <a href="index.html" class="logo">THE COLLECTION</a>
+        <div class="nav-contact">Available by Request</div>
+    </nav>
+    <main class="property-container">
+        <section class="image-gallery">
+            <div class="gallery-main">
+                <img id="mainImage" src="assets/images/suites/suite-4-main.webp" alt="KRINOS House main">
+            </div>
+            <div class="gallery-thumbnails">
+                <img src="assets/images/suites/suite-4-main.webp" alt="Image 1" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-4-living.webp" alt="Image 2" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-4-kitchen.webp" alt="Image 3" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-4-bedroom.webp" alt="Image 4" class="thumbnail" onclick="changeImage(this)">
+                <img src="assets/images/suites/suite-4-outdoor.webp" alt="Image 5" class="thumbnail" onclick="changeImage(this)">
+            </div>
+        </section>
+        <section class="property-details">
+            <div class="details-header">
+                <div>
+                    <h1>KRINOS House</h1>
+                    <p class="location">Cycladic Home in Lagkada, Amorgos</p>
+                    <div class="rating">
+                        <span class="stars">★★★★★</span>
+                        <span class="reviews">(16 reviews)</span>
+                    </div>
+                </div>
+                <button class="enquire-btn">Enquire Now</button>
+            </div>
+            <div class="highlights">
+                <div class="highlight">
+                    <span class="icon">👥</span>
+                    <div>
+                        <p class="label">Guests</p>
+                        <p class="value">5</p>
+                    </div>
+                </div>
+                <div class="highlight">
+                    <span class="icon">🛏️</span>
+                    <div>
+                        <p class="label">Beds</p>
+                        <p class="value">3</p>
+                    </div>
+                </div>
+                <div class="highlight">
+                    <span class="icon">🚿</span>
+                    <div>
+                        <p class="label">Bathrooms</p>
+                        <p class="value">2</p>
+                    </div>
+                </div>
+                <div class="highlight">
+                    <span class="icon">📍</span>
+                    <div>
+                        <p class="label">Location</p>
+                        <p class="value">Lagkada</p>
+                    </div>
+                </div>
+            </div>
+            <div class="about-section">
+                <h2>About This Property</h2>
+                <p>Beautiful Cycladic house nestled in the charming village of Lagkada. Traditional whitewashed architecture with modern amenities. An ideal retreat for families or groups seeking an authentic island experience with comfortable, contemporary provisions.</p>
+            </div>
+            <div class="amenities-section">
+                <h2>Amenities</h2>
+                <ul class="amenities-list">
+                    <li>WiFi & High-Speed Internet</li>
+                    <li>Air Conditioning</li>
+                    <li>Full Kitchen</li>
+                    <li>Multiple Terraces</li>
+                    <li>Mountain Views</li>
+                    <li>Outdoor Shower</li>
+                    <li>Traditional Whitewash</li>
+                    <li>Linens & Towels Provided</li>
+                </ul>
+            </div>
+
+            <div class="reviews-section">
+                <div class="reviews-header">
+                    <h2>Guest Reviews</h2>
+                    <div class="overall-rating">
+                        <span class="rating-stars">★★★★★</span>
+                        <span class="rating-value">4.9</span>
+                        <span class="rating-count">(16 reviews)</span>
+                    </div>
+                </div>
+                <div class="reviews-list">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">The Martinez Family</p>
+                                <p class="review-date">August 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">Wonderful experience! The house is spacious, clean, and has everything we needed. The village atmosphere is so charming. Perfect for a quiet family getaway.</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">Christine</p>
+                                <p class="review-date">July 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">Absolutely charming! The traditional architecture and modern amenities blend perfectly. The location offers peace and quiet with easy access to beaches and attractions.</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">Felipe & Carmen</p>
+                                <p class="review-date">September 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">A gem! Beautiful property with great hosts. The terraces have stunning views and the neighborhood is peaceful. We felt like locals here!</p>
+                    </div>
+
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <p class="reviewer-name">Yuki</p>
+                                <p class="review-date">June 2024</p>
+                            </div>
+                            <span class="review-stars">★★★★★</span>
+                        </div>
+                        <p class="review-text">Exceeded all expectations! The property is immaculate and the village setting is magical. Highly recommended for anyone wanting authentic Cycladic experience!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="enquire-section">
+                <button class="enquire-btn-large" onclick="openEnquireModal('KRINOS House')">Request a Stay</button>
+            </div>
+        </section>
+    </main>
+    <div id="enquireModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeEnquireModal()">&times;</span>
+            <h2>Request a Stay</h2>
+            <p id="modalPropertyName" class="suite-highlight"></p>
+            <form id="requestForm" action="https://formspree.io/f/your-id" method="POST">
+                <input type="hidden" name="property_requested" id="propertyInput">
+                <div class="form-row">
+                    <input type="text" name="name" placeholder="Full Name" required>
+                    <input type="email" name="email" placeholder="Email Address" required>
+                </div>
+                <input type="text" name="dates" placeholder="Preferred Dates (e.g., Late Sept 2026)" required>
+                <textarea name="message" placeholder="Notes on your stay (Special requirements, guest count...)"></textarea>
+                <button type="submit" class="submit-btn">Send Request</button>
+            </form>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script>
+        function changeImage(thumbnail) { document.getElementById('mainImage').src = thumbnail.src; }
+        function openEnquireModal(propertyName) { const modal = document.getElementById('enquireModal'); document.getElementById('modalPropertyName').innerText = propertyName; document.getElementById('propertyInput').value = propertyName; modal.style.display = 'block'; }
+        function closeEnquireModal() { document.getElementById('enquireModal').style.display = 'none'; }
+        window.onclick = (event) => { const modal = document.getElementById('enquireModal'); if (event.target == modal) modal.style.display = 'none'; };
+        document.addEventListener('keydown', e => { const modal = document.getElementById('enquireModal'); if (e.key === 'Escape' && modal.style.display === 'block') closeEnquireModal(); });
+        document.querySelectorAll('.enquire-btn, .enquire-btn-large').forEach(btn => { btn.addEventListener('click', () => openEnquireModal('KRINOS House')); });
+    </script>
+</body>
+</html>
