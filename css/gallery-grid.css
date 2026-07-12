@@ -1,0 +1,14 @@
+/* The Bento/Magazine grid logic */
+#gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1rem;
+}
+#gallery .suite {
+    position: relative;
+    overflow: hidden;
+}
+#gallery .suite img {
+    width: 100%;
+    display: block;
+}

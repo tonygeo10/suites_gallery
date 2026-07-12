@@ -1,0 +1,9 @@
+/* GSAP & CSS transition keyframes */
+/* simple fade in */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.suite {
+    animation: fadeIn 1s ease forwards;
+}
